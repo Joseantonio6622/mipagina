@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mis Enlaces - Desarrollador Web</title>
+    <title>Jose Antonio | Dev Portfolio</title>
     <style>
         body {
-            background-color: #0f172a; /* Fondo azul oscuro moderno */
-            color: #f1f5f9;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0f19; /* Fondo negro azulado cyber */
+            color: #e2e8f0;
+            font-family: 'Courier New', Courier, monospace, sans-serif; /* Tipografía estilo consola de código */
             margin: 0;
             padding: 0;
             display: flex;
@@ -18,104 +18,115 @@
         }
         .container {
             width: 100%;
-            max-width: 480px;
-            padding: 25px;
+            max-width: 450px;
+            padding: 30px;
             text-align: center;
+            background: #111827; /* Caja contenedora gris oscuro profesional */
+            border-radius: 16px;
+            border: 1px solid #1f2937;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
         }
         .profile-pic {
-            font-size: 4em;
-            background: #1e293b;
-            width: 100px;
-            height: 100px;
-            line-height: 100px;
+            font-size: 2.5em;
+            background: #0b0f19;
+            width: 90px;
+            height: 90px;
+            line-height: 90px;
             border-radius: 50%;
             margin: 0 auto 15px auto;
-            border: 3px solid #ff6584; /* Borde rosa neón */
-            box-shadow: 0 0 15px rgba(255, 101, 132, 0.4);
+            border: 2px solid #00f0ff; /* Borde cian tecnológico */
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+            color: #00f0ff;
         }
         h1 {
-            font-size: 1.6em;
+            font-size: 1.5em;
             margin: 5px 0;
             color: #ffffff;
+            letter-spacing: -0.5px;
         }
         .tagline {
-            font-size: 0.95em;
-            color: #94a3b8;
+            font-size: 0.9em;
+            color: #38bdf8; /* Azul brillante tech */
             margin-bottom: 30px;
+            font-weight: bold;
         }
-        /* Estilos de los botones */
+        /* Estilos de los botones estilo terminal */
         .btn-link {
             display: block;
-            background-color: #1e293b;
-            color: #f1f5f9;
+            background-color: #1f2937;
+            color: #94a3b8;
             text-decoration: none;
             padding: 16px 20px;
             margin: 15px 0;
-            border-radius: 12px;
-            font-size: 1.1em;
+            border-radius: 8px; /* Bordes menos redondeados, más serios */
+            font-size: 1em;
             font-weight: 600;
-            border: 1px solid #334155;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border: 1px solid #374151;
+            transition: all 0.25s ease;
+            text-align: left; /* Alineado a la izquierda como consola */
+            position: relative;
         }
-        /* Efectos al pasar el mouse o tocar en el móvil */
+        /* Efecto hover estilo Matrix/Cyberpunk */
         .btn-link:hover {
-            background-color: #ff6584; /* Cambia a rosa */
-            color: #ffffff;
-            border-color: #ff6584;
-            transform: translateY(-3px);
-            box-shadow: 0 10px 20px rgba(255, 101, 132, 0.2);
+            background-color: #0b0f19;
+            color: #00f0ff; /* Texto cian al pasar el mouse */
+            border-color: #00f0ff;
+            transform: translateX(4px); /* Se mueve ligeramente a la derecha */
+            box-shadow: -4px 0 0 #00f0ff; /* Línea de acento lateral */
         }
-        /* Botón especial destacado para WhatsApp */
+        /* Botón de WhatsApp enfocado al negocio */
         .btn-whatsapp {
-            border-color: #25d366;
+            border-color: #10b981; /* Verde esmeralda serio */
+            color: #10b981;
         }
         .btn-whatsapp:hover {
-            background-color: #25d366; /* Cambia a verde WhatsApp */
-            border-color: #25d366;
-            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+            color: #34d399;
+            border-color: #34d399;
+            box-shadow: -4px 0 0 #34d399;
+        }
+        .icon {
+            margin-right: 10px;
+            font-weight: bold;
         }
         footer {
             margin-top: 40px;
             font-size: 0.8em;
-            color: #64748b;
+            color: #4b5563;
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <!-- Icono o avatar de perfil (puedes cambiar el emoji por tu inicial o una foto) -->
-        <div class="profile-pic">🚀</div>
+        <!-- Icono de consola de comandos en vez de un emoji infantil -->
+        <div class="profile-pic">&lt;/&gt;</div>
 
         <h1>@jose_xxln</h1>
-        <p class="tagline">Desarrollador Web | Creando páginas y menús interactivos para tu negocio</p>
+        <p class="tagline">_software.developer_</p>
 
-        <!-- Botón 1: WhatsApp (Destacado) -->
-        <!-- RECUERDA: Cambia el número "584121234567" por el tuyo -->
+        <!-- Botón 1: WhatsApp Corporativo -->
         <a href="https://wa.me/584160105216?text=Hola!%20Vi%20tu%20perfil%20y%20quiero%20consultar%20por%20una%20página%20web." 
            target="_blank" 
            class="btn-link btn-whatsapp">
-           💬 Escríbeme al WhatsApp
+           <span class="icon">💻</span> [root] // Consultas & Proyectos
         </a>
 
-        <!-- Botón 2: Tu página de yogures rosa de demostración -->
-        <!-- RECUERDA: Cambia este enlace por el link real de tu GitHub de yogures -->
-        <a href=joseantonio6622.github.io/yogures/""
+        <!-- Botón 2: Demostración de producto (Arreglado el error de comillas) -->
+        <a href="https://joseantonio6622.github.io/yogures/"
            target="_blank" 
            class="btn-link">
-           🍦 Ejemplo: Web de Yogures Pink
+           <span class="icon">📁</span> src/ portfolio / Web_Yogures
         </a>
 
-        <!-- Botón 3: Tu perfil de Instagram o portafolio -->
+        <!-- Botón 3: Canal de contacto Social -->
         <a href="https://instagram.com/tu_usuario" 
            target="_blank" 
            class="btn-link">
-           📸 Sigueme en Instagram
+           <span class="icon">📡</span> net/ instagram_feed
         </a>
 
         <footer>
-            <p>Diseñado por mí usando código real ⚡</p>
+            <p>System.out.println("Hecho en código real"); // 2026</p>
         </footer>
     </div>
 
